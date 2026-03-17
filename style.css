@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #48754380;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: rgb(37, 10, 187);
+    font-size: 100px;
+}
+
+#status {
+    margin-bottom: 20px;
+    font-size: 50px;
+    color: rgb(94, 11, 11);
+    font-weight: bold;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 400px);
+    grid-template-rows: repeat(3, 400px);
+    gap: 0;
+    width: 1202px;
+    height: 1202px; 
+}
+
+.box {
+    width: 400px;
+    height: 400px;
+    background-color: rgb(215, 224, 225);
+    border: none;
+    font-size: 120px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+    border-radius: 1rem;
+}
+
+.box:nth-child(3n) {
+    border-right: none;
+}
+
+.box:nth-child(n+7) {
+    border-bottom: none;
+}
+
+.box:hover {
+    background-color: #f0f0f0;
+}
+
+.box:hover {
+    background-color: #f0f0f0;
+}
+
+.buttons {
+    margin-top: 150px;
+    display: flex;
+    gap: 10px;
+}
+
+#start-btn {
+    padding: 50px 50px;
+    font-size: 2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+ #reset-btn {
+    padding: 50px 30px;
+    font-size: 2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#start-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#start-btn:hover {
+    background-color: #45a049;
+}
+
+#reset-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+#reset-btn:hover {
+    background-color: #da190b;
+}
+
